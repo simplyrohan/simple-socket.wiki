@@ -68,11 +68,11 @@ sock.close()
 ```
 
 # Variables
-```Socket.host```: host address from initialisation (Socket will not change address if this variable is modified.  
+```Socket.host```: host address from initialisation (Socket will not change address if this variable is modified)  
 ```Socket.port```: port number from initialisation (Socket will not change port if this variable is modified.  
-```Socket.type```: type of socket (server|client) from initialisation (Socket will not change type if this variable is modified.  
-```Socket.connections```: list of server connections (Connection will not be handled if you change this variable, and it may cause errors).  
-```Socket.on_recv```: method to be called when connection sends data (This variable may be changed, however using 'set_on_recv' decorator is recommended).  
+```Socket.type```: type of socket (server|client) from initialisation (Socket will not change type if this variable is modified)  
+```Socket.connections```: list of server connections (Connection will not be handled if you change this variable, and it may cause errors)  
+```Socket.on_recv```: method to be called when connection sends data (This variable may be changed, however using 'set_on_recv' decorator is recommended)  
 ```Socket.on_connect```: method to be called when new connection is opened (This variable may be changed, however using 'set_on_connect' decorator is recommended).  
 
 
